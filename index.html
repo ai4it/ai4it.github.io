@@ -1403,45 +1403,57 @@
 }
 
 
+
 /* ==========================================
-   HERO BANNER - FIT FIRST SCREEN
+   HERO BANNER - FULL SCREEN COVER
    ========================================== */
 
+/* Desktop: fill the entire screen */
 @media (min-width: 992px) {
 
-    /* Limit banner height to the remaining viewport */
     .div-background {
+        width: 100% !important;
         height: calc(100vh - 110px) !important;
         min-height: 0 !important;
         max-height: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
         overflow: hidden !important;
         background-color: #102B49 !important;
     }
 
-    /* Display the complete image without cropping */
     .div-background .hero-banner-image {
         display: block !important;
         width: 100% !important;
         height: 100% !important;
-        max-width: 100% !important;
-        object-fit: contain !important;
-        object-position: center center !important;
+        max-width: none !important;
+
+        /* Fill the screen and crop excess areas */
+        object-fit: cover !important;
+
+        /* Focus on the city and waterfront */
+        object-position: center 58% !important;
     }
 
 }
 
-/* Keep the original mobile image layout */
+/* Mobile: preserve original responsive layout */
 @media (max-width: 991px) {
 
     .div-background {
+        width: 100% !important;
         height: auto !important;
         min-height: 0 !important;
+        overflow: hidden !important;
     }
 
     .div-background .hero-banner-image {
+        display: block !important;
         width: 100% !important;
         height: auto !important;
+        max-width: 100% !important;
         object-fit: contain !important;
+        object-position: center center !important;
     }
 
 }
