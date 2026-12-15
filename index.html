@@ -1860,7 +1860,77 @@
     }
 
 }
-        
+
+
+/* ==========================================
+   SCOPE AND TOPICS OF INTEREST
+   ========================================== */
+
+/* Introduction paragraph */
+#ScopeTopics .scope-intro {
+    font-size: 23px !important;
+    line-height: 1.85 !important;
+    color: #252525 !important;
+    font-weight: 400 !important;
+    text-align: left !important;
+    margin-bottom: 24px !important;
+}
+
+/* Topic list indentation */
+#ScopeTopics .scope-topic-list {
+    list-style-type: disc !important;
+    list-style-position: outside !important;
+
+    /* Overall indentation */
+    padding-left: 1.8rem !important;
+
+    margin-top: 20px !important;
+    margin-bottom: 24px !important;
+}
+
+/* Individual topic text */
+#ScopeTopics .scope-topic-list li {
+    font-size: 22px !important;
+    line-height: 1.8 !important;
+    color: #252525 !important;
+    font-weight: 400 !important;
+
+    /* Space between bullet and text */
+    padding-left: 0.35rem !important;
+
+    /* Space between topics */
+    margin-bottom: 16px !important;
+
+    text-align: left !important;
+}
+
+/* Bold only the topic names */
+#ScopeTopics .scope-topic-list li strong {
+    font-weight: 700 !important;
+    color: #252525 !important;
+}
+
+/* Mobile adaptation */
+@media (max-width: 768px) {
+
+    #ScopeTopics .scope-intro {
+        font-size: 19px !important;
+        line-height: 1.75 !important;
+    }
+
+    #ScopeTopics .scope-topic-list {
+        padding-left: 1.5rem !important;
+    }
+
+    #ScopeTopics .scope-topic-list li {
+        font-size: 19px !important;
+        line-height: 1.7 !important;
+        margin-bottom: 12px !important;
+        padding-left: 0.25rem !important;
+    }
+
+}
+
     </style>
 </head>
 
@@ -2085,35 +2155,77 @@
             SCOPE AND TOPICS OF INTEREST
         </h2>
 
-        <div class="abstract-simple">
+     
+<div class="abstract-simple">
 
-            <ul>
-                <li>
-                    Knowledge representation and reasoning, including knowledge graphs, graph neural networks,
-                    domain priors, and neuro-symbolic methods.
-                </li>
+    <!-- Introduction -->
+    <p class="scope-intro">
+        The session centers on spatial multimedia intelligence for intelligent transportation 
+        and future mobility. Submissions may address perception, spatial modeling, or task-oriented 
+        reasoning at a single stage or across several. Related public-service applications include 
+        accessible travel, infrastructure inspection, and flood preparedness, where multimedia 
+        evidence informs similar operational decisions.
+    </p>
 
-                <li>
-                    Retrieval-augmented generation, evidence-grounded question answering, multimodal foundation models,
-                    and tool-using AI agents.
-                </li>
+    <!-- Topics of Interest -->
+    <ul class="scope-topic-list">
 
-                <li>
-                    Recommender systems, user and learner modeling, knowledge tracing, and adaptive learning systems.
-                </li>
+        <li>
+            <strong>Multimodal sensing and perception.</strong>
+            Aerial, roadside, mobile, satellite, surface-water, and underwater imagery, video, depth, 
+            LiDAR, radar, thermal and event sensors, and sonar. Topics include efficient detection and 
+            tracking, adverse-weather restoration, and image enhancement that preserves features needed 
+            for later tasks.
+        </li>
 
-                <li>
-                    Knowledge-enhanced visual recognition, multimedia retrieval, sensor fusion, and applications in
-                    intelligent transportation, remote sensing, healthcare, and scientific discovery.
-                </li>
+        <li>
+            <strong>Cross-platform fusion and 3D scene modeling.</strong>
+            Aerial-to-ground and satellite-to-UAV alignment, neural and geometric 3D reconstruction, 
+            dynamic mapping, and time-varying scene representations that retain the location and time 
+            of the observations supporting them.
+        </li>
 
-                <li>
-                    Continual knowledge updating, explainability, and benchmarks or system evaluations that measure
-                    evidence use, robustness, or deployment efficiency.
-                </li>
-            </ul>
+        <li>
+            <strong>Synthetic media and simulation.</strong>
+            Synthetic datasets, generative scene modeling, digital twins, virtual testbeds, and transfer 
+            from simulation to real settings. Contributions may use these tools for training, controlled 
+            testing, or rare-event analysis and should explain the target application and the relevance 
+            of the evaluation.
+        </li>
 
-        </div>
+        <li>
+            <strong>Vision-language grounding and spatial reasoning.</strong>
+            Aerial visual question answering, open-vocabulary recognition, cross-view retrieval, and 
+            grounding natural-language instructions in maps, 3D scenes, or specific image and video 
+            evidence. We also welcome work on reasoning with partial, conflicting, or outdated observations.
+        </li>
+
+        <li>
+            <strong>Agentic workflows and trustworthy deployment.</strong>
+            Task planning, coordination across sensing platforms, tool use with maps and simulators, 
+            requests for follow-up measurements, and human-supervised recommendations. Relevant evaluation 
+            covers localization error, uncertainty calibration, end-to-end latency, edge–cloud trade-offs, 
+            and the ability to flag insufficient evidence.
+        </li>
+
+        <li>
+            <strong>Future mobility and related public services.</strong>
+            Core applications include road and aerial traffic perception, connected mobility, air–ground 
+            coordination, and low-altitude logistics. Related public-service work may address reliable access 
+            to essential destinations, bridge and waterway inspection, or earlier flood warnings.
+        </li>
+
+        <li>
+            <strong>Industry papers and deployment studies.</strong>
+            We welcome full research papers on multimedia methods and deployed systems for mobility or related 
+            public-service tasks. Papers should describe the technical contribution, the conditions of its intended 
+            use, and the evidence used to evaluate its performance in the field or in a representative test setting.
+        </li>
+
+    </ul>
+
+</div>
+   
 
     </div>
 
