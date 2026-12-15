@@ -1403,6 +1403,49 @@
 }
 
 
+/* ==========================================
+   HERO BANNER - FIT FIRST SCREEN
+   ========================================== */
+
+@media (min-width: 992px) {
+
+    /* Limit banner height to the remaining viewport */
+    .div-background {
+        height: calc(100vh - 110px) !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: hidden !important;
+        background-color: #102B49 !important;
+    }
+
+    /* Display the complete image without cropping */
+    .div-background .hero-banner-image {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100% !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+    }
+
+}
+
+/* Keep the original mobile image layout */
+@media (max-width: 991px) {
+
+    .div-background {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .div-background .hero-banner-image {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: contain !important;
+    }
+
+}
+
 
         
     </style>
