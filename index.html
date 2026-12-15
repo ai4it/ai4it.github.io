@@ -1278,6 +1278,45 @@
 
 }
 
+
+/* Logo vertically centered in navigation bar */
+#mainNav {
+    display: flex;
+    align-items: center !important;
+}
+
+#mainNav > .navlogo {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+}
+
+#mainNav > .navlogo > div:last-child {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+}
+
+#mainNav .image-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+#mainNav #logo-nav-bar {
+    display: block;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Preserve mobile navigation layout */
+@media (max-width: 1024px) {
+    #mainNav > .navlogo {
+        display: grid;
+        align-items: center;
+    }
+}
+
         
     </style>
 </head>
